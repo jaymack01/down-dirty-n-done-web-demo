@@ -1,10 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Down Dirty 'N' Done | Professional Cleaning Services</title>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Down Dirty 'N' Done | Professional Cleaning Services
+    </title>
 
     <!-- Bootstrap -->
     <link
@@ -13,80 +20,158 @@
     >
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css">
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
 </head>
 
 <body>
 
-    <!-- Demo Banner -->
+    <!-- =========================
+         PAGE LOADER
+    ========================== -->
+
+    <div id="page-loader">
+        <div class="loader-spinner"></div>
+        <p>Loading...</p>
+    </div>
+
+    <!-- FAIL-SAFE LOADER -->
+    <script>
+        setTimeout(function () {
+            const loader = document.getElementById("page-loader");
+
+            if (loader) {
+                loader.classList.add("loader-hidden");
+
+                setTimeout(function () {
+                    loader.style.display = "none";
+                }, 400);
+            }
+        }, 1200);
+    </script>
+
+
+    <!-- =========================
+         DEMO BANNER
+    ========================== -->
+
     <div class="demo-banner">
-        Website Concept Demo — Not the Official Down Dirty 'N' Done Website
+        Demo website created for portfolio purposes.
     </div>
 
 
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <nav class="navbar navbar-expand-lg custom-navbar">
+
         <div class="container">
 
-            <a class="navbar-brand fw-bold" href="index.html">
-                DOWN DIRTY 'N' DONE
+            <a
+                class="navbar-brand brand-logo"
+                href="index.html"
+            >
+                <img
+                    src="images/logo.jpg"
+                    alt="Down Dirty 'N' Done Logo"
+                >
+
+                <span>
+                    DOWN DIRTY 'N' DONE
+                </span>
             </a>
+
 
             <button
                 class="navbar-toggler"
                 type="button"
                 data-bs-toggle="collapse"
-                data-bs-target="#navbarNav"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
             >
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
+
+            <div
+                class="collapse navbar-collapse"
+                id="mainNavbar"
+            >
 
                 <ul class="navbar-nav ms-auto align-items-lg-center">
 
                     <li class="nav-item">
-                        <a class="nav-link active" href="index.html">Home</a>
+                        <a
+                            class="nav-link active"
+                            href="index.html"
+                        >
+                            Home
+                        </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
+                        <a
+                            class="nav-link"
+                            href="about.html"
+                        >
+                            About
+                        </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="about.html">About</a>
+                        <a
+                            class="nav-link"
+                            href="services.html"
+                        >
+                            Services
+                        </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="gallery.html">Gallery</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
+                        <a
+                            class="nav-link"
+                            href="gallery.html"
+                        >
+                            Gallery
+                        </a>
                     </li>
 
                     <li class="nav-item ms-lg-3">
-                        <a class="btn quote-btn" href="contact.html">
-                            Get a Quote
+                        <a
+                            class="btn quote-btn"
+                            href="contact.html"
+                        >
+                            Get a Free Quote
                         </a>
                     </li>
 
                 </ul>
 
             </div>
+
         </div>
+
     </nav>
 
 
-    <!-- Hero Section -->
-    <header class="home-hero">
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="home-hero">
+
         <div class="container">
 
-            <div class="row align-items-center">
+            <div class="row">
 
-                <div class="col-lg-7">
+                <div class="col-lg-8">
 
-                    <p class="section-label light-label">
+                    <p class="section-label">
                         PROFESSIONAL CLEANING SERVICES
                     </p>
 
@@ -99,19 +184,25 @@
                     </h1>
 
                     <p class="home-hero-text">
-                        Professional residential and commercial cleaning services
-                        in the Denver area. We handle the mess so you can focus on
-                        what matters.
+                        Professional residential and commercial cleaning
+                        designed to give you a cleaner, healthier, and
+                        more comfortable space.
                     </p>
 
                     <div class="hero-buttons">
 
-                        <a href="contact.html" class="btn primary-btn me-2">
+                        <a
+                            href="contact.html"
+                            class="btn primary-btn"
+                        >
                             Get a Free Quote
                         </a>
 
-                        <a href="services.html" class="btn hero-secondary-btn">
-                            View Our Services
+                        <a
+                            href="services.html"
+                            class="btn hero-secondary-btn"
+                        >
+                            View Services
                         </a>
 
                     </div>
@@ -121,26 +212,32 @@
             </div>
 
         </div>
-    </header>
+
+    </section>
 
 
-    <!-- Services Preview -->
-    <section class="home-services-section">
+    <!-- =========================
+         SERVICES PREVIEW
+    ========================== -->
+
+    <section class="home-services-section reveal-up">
+
         <div class="container">
 
-            <div class="text-center section-heading">
+            <div class="section-heading text-center">
 
                 <p class="section-label">
                     OUR SERVICES
                 </p>
 
                 <h2>
-                    Cleaning solutions for every space.
+                    Cleaning Services Built Around You
                 </h2>
 
                 <p>
-                    From routine home cleaning to deep cleans and move services,
-                    we make it easier to keep your space looking its best.
+                    Whether you need regular home cleaning or a detailed
+                    commercial clean, we provide dependable services
+                    designed around your space.
                 </p>
 
             </div>
@@ -148,8 +245,7 @@
 
             <div class="row g-4">
 
-                <!-- Residential -->
-                <div class="col-md-6 col-lg-3">
+                <div class="col-lg-3 col-md-6">
 
                     <div class="service-preview-card">
 
@@ -157,15 +253,17 @@
                             🏠
                         </div>
 
-                        <h3>Residential Cleaning</h3>
+                        <h3>
+                            Residential Cleaning
+                        </h3>
 
                         <p>
-                            Keep your home fresh, clean, and comfortable with
-                            dependable cleaning service.
+                            Keep your home clean, comfortable, and ready
+                            for whatever your week brings.
                         </p>
 
                         <a href="services.html">
-                            Learn More →
+                            Learn More
                         </a>
 
                     </div>
@@ -173,8 +271,7 @@
                 </div>
 
 
-                <!-- Commercial -->
-                <div class="col-md-6 col-lg-3">
+                <div class="col-lg-3 col-md-6">
 
                     <div class="service-preview-card">
 
@@ -182,15 +279,17 @@
                             🏢
                         </div>
 
-                        <h3>Commercial Cleaning</h3>
+                        <h3>
+                            Commercial Cleaning
+                        </h3>
 
                         <p>
-                            Professional cleaning for offices, businesses, and
-                            other commercial spaces.
+                            Professional cleaning solutions for offices
+                            and commercial spaces.
                         </p>
 
                         <a href="services.html">
-                            Learn More →
+                            Learn More
                         </a>
 
                     </div>
@@ -198,8 +297,7 @@
                 </div>
 
 
-                <!-- Move In / Out -->
-                <div class="col-md-6 col-lg-3">
+                <div class="col-lg-3 col-md-6">
 
                     <div class="service-preview-card">
 
@@ -207,15 +305,17 @@
                             📦
                         </div>
 
-                        <h3>Move In / Move Out</h3>
+                        <h3>
+                            Move In / Move Out
+                        </h3>
 
                         <p>
-                            Make moving easier with a detailed top-to-bottom
-                            cleaning service.
+                            A detailed clean to help prepare your space
+                            for moving in or handing over the keys.
                         </p>
 
                         <a href="services.html">
-                            Learn More →
+                            Learn More
                         </a>
 
                     </div>
@@ -223,8 +323,7 @@
                 </div>
 
 
-                <!-- Deep Cleaning -->
-                <div class="col-md-6 col-lg-3">
+                <div class="col-lg-3 col-md-6">
 
                     <div class="service-preview-card">
 
@@ -232,15 +331,17 @@
                             ✨
                         </div>
 
-                        <h3>Deep Cleaning</h3>
+                        <h3>
+                            Deep Cleaning
+                        </h3>
 
                         <p>
-                            A more detailed clean designed to tackle buildup,
-                            dust, and hard-to-reach areas.
+                            Extra attention to the areas that need more
+                            than your everyday cleaning.
                         </p>
 
                         <a href="services.html">
-                            Learn More →
+                            Learn More
                         </a>
 
                     </div>
@@ -252,31 +353,38 @@
 
             <div class="text-center mt-5">
 
-                <a href="services.html" class="btn primary-btn">
+                <a
+                    href="services.html"
+                    class="btn primary-btn"
+                >
                     View All Services
                 </a>
 
             </div>
 
         </div>
+
     </section>
 
 
-    <!-- About Preview -->
-    <section class="home-about-section">
+    <!-- =========================
+         ABOUT PREVIEW
+    ========================== -->
+
+    <section class="home-about-section reveal-left">
+
         <div class="container">
 
             <div class="row align-items-center g-5">
 
-                <!-- Image -->
                 <div class="col-lg-6">
 
                     <div class="home-about-image-wrapper">
 
                         <img
-                            src="images/home-cleaning.jpg"
-                            alt="Clean modern home"
-                            class="img-fluid home-about-image"
+                            src="images/about-cleaning.jpg"
+                            alt="Professional cleaning service"
+                            class="home-about-image"
                         >
 
                     </div>
@@ -284,31 +392,32 @@
                 </div>
 
 
-                <!-- Text -->
                 <div class="col-lg-6">
 
                     <p class="section-label">
-                        LOCALLY OWNED & OPERATED
+                        ABOUT US
                     </p>
 
                     <h2>
-                        A cleaner community starts with a cleaner space.
+                        Cleaning You Can Depend On
                     </h2>
 
                     <p>
-                        Down Dirty 'N' Done is focused on delivering dependable,
-                        professional cleaning services for homes and businesses
-                        throughout the Denver area.
+                        Down Dirty 'N' Done is focused on providing
+                        dependable, professional cleaning services for
+                        homes and businesses.
                     </p>
 
                     <p>
-                        We believe every space deserves attention, care, and
-                        reliable service. Whether you need help with your home,
-                        office, rental property, or move, our goal is to make
-                        cleaning one less thing you have to worry about.
+                        Our goal is simple: provide quality cleaning,
+                        clear communication, and a service customers
+                        feel comfortable relying on.
                     </p>
 
-                    <a href="about.html" class="btn primary-btn">
+                    <a
+                        href="about.html"
+                        class="btn primary-btn"
+                    >
                         Learn More About Us
                     </a>
 
@@ -317,26 +426,31 @@
             </div>
 
         </div>
+
     </section>
 
 
-    <!-- Why Choose Us -->
-    <section class="home-why-section">
+    <!-- =========================
+         WHY CHOOSE US
+    ========================== -->
+
+    <section class="home-why-section reveal-right">
+
         <div class="container">
 
-            <div class="text-center section-heading">
+            <div class="section-heading text-center">
 
                 <p class="section-label light-label">
                     WHY CHOOSE US
                 </p>
 
                 <h2>
-                    Professional service. Real results.
+                    Cleaning Done With Care
                 </h2>
 
                 <p>
-                    We focus on dependable service, quality work, and making the
-                    cleaning process simple.
+                    We focus on dependable service, attention to detail,
+                    and making the cleaning process simple.
                 </p>
 
             </div>
@@ -344,7 +458,7 @@
 
             <div class="row g-4">
 
-                <div class="col-md-6 col-lg-3">
+                <div class="col-lg-4">
 
                     <div class="why-card">
 
@@ -352,10 +466,13 @@
                             ✓
                         </div>
 
-                        <h3>Reliable Service</h3>
+                        <h3>
+                            Reliable Service
+                        </h3>
 
                         <p>
-                            Dependable cleaning service designed around your needs.
+                            We value showing up, communicating clearly,
+                            and providing dependable service.
                         </p>
 
                     </div>
@@ -363,19 +480,21 @@
                 </div>
 
 
-                <div class="col-md-6 col-lg-3">
+                <div class="col-lg-4">
 
                     <div class="why-card">
 
                         <div class="why-icon">
-                            ⏱
+                            ✦
                         </div>
 
-                        <h3>On-Time Service</h3>
+                        <h3>
+                            Attention to Detail
+                        </h3>
 
                         <p>
-                            We value your time and aim to make every appointment
-                            simple and convenient.
+                            We focus on the details that help make your
+                            space feel truly clean and refreshed.
                         </p>
 
                     </div>
@@ -383,39 +502,21 @@
                 </div>
 
 
-                <div class="col-md-6 col-lg-3">
+                <div class="col-lg-4">
 
                     <div class="why-card">
 
                         <div class="why-icon">
-                            ★
+                            ♥
                         </div>
 
-                        <h3>Quality Results</h3>
+                        <h3>
+                            Customer Focused
+                        </h3>
 
                         <p>
-                            Attention to detail helps make every room feel cleaner
-                            and more comfortable.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="why-card">
-
-                        <div class="why-icon">
-                            ♻
-                        </div>
-
-                        <h3>Cleaner Spaces</h3>
-
-                        <p>
-                            Our goal is to help create healthier, cleaner spaces
-                            for your home or business.
+                            Every home and business is different, so we
+                            work around your needs and priorities.
                         </p>
 
                     </div>
@@ -425,11 +526,16 @@
             </div>
 
         </div>
+
     </section>
 
 
-    <!-- Gallery Preview -->
-    <section class="home-gallery-section">
+    <!-- =========================
+         GALLERY PREVIEW
+    ========================== -->
+
+    <section class="home-gallery-section reveal-scale">
+
         <div class="container">
 
             <div class="row align-items-end mb-5">
@@ -441,11 +547,12 @@
                     </p>
 
                     <h2>
-                        See the difference a clean space can make.
+                        Clean Spaces Speak for Themselves
                     </h2>
 
                     <p>
-                        Take a look at some of the spaces we've helped refresh.
+                        Take a look at some examples of clean,
+                        refreshed spaces.
                     </p>
 
                 </div>
@@ -453,8 +560,11 @@
 
                 <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
 
-                    <a href="gallery.html" class="btn primary-btn">
-                        View Gallery
+                    <a
+                        href="gallery.html"
+                        class="btn primary-btn"
+                    >
+                        View Full Gallery
                     </a>
 
                 </div>
@@ -462,84 +572,119 @@
             </div>
 
 
-            <div class="row g-3">
+            <div class="row g-4">
 
                 <div class="col-md-4">
+
                     <img
                         src="images/gallery-home-1.jpg"
                         alt="Clean living room"
                         class="gallery-preview-image"
                     >
+
                 </div>
 
+
                 <div class="col-md-4">
+
                     <img
                         src="images/gallery-home-2.jpg"
                         alt="Clean kitchen"
                         class="gallery-preview-image"
                     >
+
                 </div>
 
+
                 <div class="col-md-4">
+
                     <img
                         src="images/gallery-home-3.jpg"
                         alt="Clean bathroom"
                         class="gallery-preview-image"
                     >
+
                 </div>
 
             </div>
 
         </div>
+
     </section>
 
 
-    <!-- CTA Section -->
-    <section class="home-cta">
+    <!-- =========================
+         CTA
+    ========================== -->
+
+    <section class="home-cta reveal-up">
+
         <div class="container text-center">
 
             <p class="section-label light-label">
-                NEED A CLEANER SPACE?
+                READY FOR A CLEANER SPACE?
             </p>
 
             <h2>
-                Let us handle the dirty work.
+                Let Us Take Cleaning Off Your To-Do List
             </h2>
 
             <p>
-                Tell us about your home, business, or cleaning needs and request
-                a free quote today.
+                Tell us what you need cleaned and we'll help create
+                the right cleaning plan for your space.
             </p>
 
-            <a href="contact.html" class="btn light-btn">
-                Get Your Free Quote
+            <a
+                href="contact.html"
+                class="btn light-btn"
+            >
+                Request Your Free Quote
             </a>
 
         </div>
+
     </section>
 
 
-    <!-- Footer -->
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
     <footer class="site-footer">
+
         <div class="container">
 
             <div class="row g-4">
 
-                <div class="col-md-5">
+                <div class="col-lg-5">
 
-                    <h4>DOWN DIRTY 'N' DONE</h4>
+                    <div class="footer-brand">
+
+                        <img
+                            src="images/logo.jpg"
+                            alt="Down Dirty 'N' Done Logo"
+                        >
+
+                        <h4>
+                            DOWN DIRTY 'N' DONE
+                        </h4>
+
+                    </div>
 
                     <p>
-                        Professional residential and commercial cleaning services
-                        in the Denver area.
+                        Professional residential and commercial cleaning
+                        services designed to help keep your space clean,
+                        comfortable, and ready for life.
                     </p>
 
                 </div>
 
 
-                <div class="col-md-3">
+                <div class="col-lg-3">
 
-                    <h5>Quick Links</h5>
+                    <h5>
+                        Quick Links
+                    </h5>
 
                     <ul class="footer-links">
 
@@ -548,11 +693,11 @@
                         </li>
 
                         <li>
-                            <a href="services.html">Services</a>
+                            <a href="about.html">About</a>
                         </li>
 
                         <li>
-                            <a href="about.html">About</a>
+                            <a href="services.html">Services</a>
                         </li>
 
                         <li>
@@ -568,17 +713,22 @@
                 </div>
 
 
-                <div class="col-md-4">
+                <div class="col-lg-4">
 
-                    <h5>Get Started</h5>
+                    <h5>
+                        Ready to Get Started?
+                    </h5>
 
                     <p>
-                        Need a cleaning quote? Contact us and tell us about your
-                        space.
+                        Request a free cleaning quote and tell us
+                        what your space needs.
                     </p>
 
-                    <a href="contact.html" class="btn footer-btn">
-                        Request a Quote
+                    <a
+                        href="contact.html"
+                        class="btn footer-btn"
+                    >
+                        Get a Free Quote
                     </a>
 
                 </div>
@@ -592,22 +742,24 @@
             <div class="footer-bottom text-center">
 
                 <p>
-                    © 2026 Down Dirty 'N' Done. Website concept demo.
+                    © 2026 Down Dirty 'N' Done. All rights reserved.
                 </p>
 
             </div>
 
         </div>
+
     </footer>
 
 
-    <!-- Bootstrap JavaScript -->
+    <!-- Bootstrap -->
     <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-    </script>
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
 
-    <!-- Custom JavaScript -->
+    <!-- Your JavaScript -->
     <script src="js/script.js"></script>
 
 </body>
+
 </html>

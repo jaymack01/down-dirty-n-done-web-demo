@@ -17,6 +17,16 @@
 </head>
 
 <body>
+      <!-- Loading Screen -->
+    <div id="page-loader">
+        <div class="loader-spinner"></div>
+        <p>Loading...</p>
+    </div>
+
+    <!-- Your navbar starts here -->
+    <nav class="navbar navbar-expand-lg">
+        ...
+    </nav>
 
     <!-- Demo Banner -->
     <div class="demo-banner">
@@ -25,22 +35,27 @@
 
 
     <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
-        <div class="container">
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
 
-           <a class="navbar-brand brand-logo" href="index.html">
-    <img src="images/logo.jpg" alt="Down Dirty 'N' Done Logo">
-    <span>DOWN DIRTY 'N' DONE</span>
-</a>
+        <a class="navbar-brand brand-logo" href="index.html">
+            <img src="images/logo.jpg" alt="Down Dirty 'N' Done Logo">
+            <span>DOWN DIRTY 'N' DONE</span>
+        </a>
 
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbarNav"
-            >
-                <span class="navbar-toggler-icon"></span>
-            </button>
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+<p id="form-status"></p>
 
             <div class="collapse navbar-collapse" id="navbarNav">
 
@@ -109,7 +124,7 @@
 
 
     <!-- Contact Section -->
-    <section class="contact-section">
+  <section class="contact-section reveal">
         <div class="container">
 
             <div class="row g-5">
@@ -217,224 +232,242 @@
                         </h2>
 
 
-                        <form>
+                        <form
+    id="quote-form"
+    action="https://formspree.io/f/xeaegopl"
+    method="POST"
+>
 
-                            <div class="row g-3">
+    <div class="row g-3">
 
-                                <div class="col-md-6">
+        <div class="col-md-6">
 
-                                    <label for="firstName" class="form-label">
-                                        First Name
-                                    </label>
+            <label for="firstName" class="form-label">
+                First Name
+            </label>
 
-                                    <input
-                                        type="text"
-                                        class="form-control"
-                                        id="firstName"
-                                        placeholder="Your first name"
-                                    >
+            <input
+                type="text"
+                class="form-control"
+                id="firstName"
+                name="First Name"
+                placeholder="Your first name"
+                required
+            >
 
-                                </div>
+        </div>
 
 
-                                <div class="col-md-6">
+        <div class="col-md-6">
 
-                                    <label for="lastName" class="form-label">
-                                        Last Name
-                                    </label>
+            <label for="lastName" class="form-label">
+                Last Name
+            </label>
 
-                                    <input
-                                        type="text"
-                                        class="form-control"
-                                        id="lastName"
-                                        placeholder="Your last name"
-                                    >
+            <input
+                type="text"
+                class="form-control"
+                id="lastName"
+                name="Last Name"
+                placeholder="Your last name"
+                required
+            >
 
-                                </div>
+        </div>
 
 
-                                <div class="col-md-6">
+        <div class="col-md-6">
 
-                                    <label for="email" class="form-label">
-                                        Email
-                                    </label>
+            <label for="email" class="form-label">
+                Email
+            </label>
 
-                                    <input
-                                        type="email"
-                                        class="form-control"
-                                        id="email"
-                                        placeholder="you@example.com"
-                                    >
+            <input
+                type="email"
+                class="form-control"
+                id="email"
+                name="Email"
+                placeholder="you@example.com"
+                required
+            >
 
-                                </div>
+        </div>
 
 
-                                <div class="col-md-6">
+        <div class="col-md-6">
 
-                                    <label for="phone" class="form-label">
-                                        Phone
-                                    </label>
+            <label for="phone" class="form-label">
+                Phone
+            </label>
 
-                                    <input
-                                        type="tel"
-                                        class="form-control"
-                                        id="phone"
-                                        placeholder="(555) 555-5555"
-                                    >
+            <input
+                type="tel"
+                class="form-control"
+                id="phone"
+                name="Phone"
+                placeholder="(555) 555-5555"
+            >
 
-                                </div>
+        </div>
 
 
-                                <div class="col-12">
+        <div class="col-12">
 
-                                    <label for="service" class="form-label">
-                                        Cleaning Service
-                                    </label>
+            <label for="service" class="form-label">
+                Cleaning Service
+            </label>
 
-                                    <select
-                                        class="form-select"
-                                        id="service"
-                                    >
+            <select
+                class="form-select"
+                id="service"
+                name="Cleaning Service"
+                required
+            >
 
-                                        <option selected>
-                                            Choose a service
-                                        </option>
+                <option value="" selected disabled>
+                    Choose a service
+                </option>
 
-                                        <option>
-                                            Residential Cleaning
-                                        </option>
+                <option value="Residential Cleaning">
+                    Residential Cleaning
+                </option>
 
-                                        <option>
-                                            Commercial Cleaning
-                                        </option>
+                <option value="Commercial Cleaning">
+                    Commercial Cleaning
+                </option>
 
-                                        <option>
-                                            Move In / Move Out Cleaning
-                                        </option>
+                <option value="Move In / Move Out Cleaning">
+                    Move In / Move Out Cleaning
+                </option>
 
-                                        <option>
-                                            Deep Cleaning
-                                        </option>
+                <option value="Deep Cleaning">
+                    Deep Cleaning
+                </option>
 
-                                        <option>
-                                            Custom Cleaning Request
-                                        </option>
+                <option value="Custom Cleaning Request">
+                    Custom Cleaning Request
+                </option>
 
-                                    </select>
+            </select>
 
-                                </div>
+        </div>
 
 
-                                <div class="col-md-6">
+        <div class="col-md-6">
 
-                                    <label for="propertyType" class="form-label">
-                                        Property Type
-                                    </label>
+            <label for="propertyType" class="form-label">
+                Property Type
+            </label>
 
-                                    <select
-                                        class="form-select"
-                                        id="propertyType"
-                                    >
+            <select
+                class="form-select"
+                id="propertyType"
+                name="Property Type"
+            >
 
-                                        <option selected>
-                                            Select property type
-                                        </option>
+                <option value="" selected disabled>
+                    Select property type
+                </option>
 
-                                        <option>
-                                            House
-                                        </option>
+                <option value="House">
+                    House
+                </option>
 
-                                        <option>
-                                            Apartment
-                                        </option>
+                <option value="Apartment">
+                    Apartment
+                </option>
 
-                                        <option>
-                                            Office
-                                        </option>
+                <option value="Office">
+                    Office
+                </option>
 
-                                        <option>
-                                            Commercial Space
-                                        </option>
+                <option value="Commercial Space">
+                    Commercial Space
+                </option>
 
-                                        <option>
-                                            Other
-                                        </option>
+                <option value="Other">
+                    Other
+                </option>
 
-                                    </select>
+            </select>
 
-                                </div>
+        </div>
 
 
-                                <div class="col-md-6">
+        <div class="col-md-6">
 
-                                    <label for="frequency" class="form-label">
-                                        Cleaning Frequency
-                                    </label>
+            <label for="frequency" class="form-label">
+                Cleaning Frequency
+            </label>
 
-                                    <select
-                                        class="form-select"
-                                        id="frequency"
-                                    >
+            <select
+                class="form-select"
+                id="frequency"
+                name="Cleaning Frequency"
+            >
 
-                                        <option selected>
-                                            Select frequency
-                                        </option>
+                <option value="" selected disabled>
+                    Select frequency
+                </option>
 
-                                        <option>
-                                            One-Time Cleaning
-                                        </option>
+                <option value="One-Time Cleaning">
+                    One-Time Cleaning
+                </option>
 
-                                        <option>
-                                            Weekly
-                                        </option>
+                <option value="Weekly">
+                    Weekly
+                </option>
 
-                                        <option>
-                                            Every Two Weeks
-                                        </option>
+                <option value="Every Two Weeks">
+                    Every Two Weeks
+                </option>
 
-                                        <option>
-                                            Monthly
-                                        </option>
+                <option value="Monthly">
+                    Monthly
+                </option>
 
-                                        <option>
-                                            Not Sure Yet
-                                        </option>
+                <option value="Not Sure Yet">
+                    Not Sure Yet
+                </option>
 
-                                    </select>
+            </select>
 
-                                </div>
+        </div>
 
 
-                                <div class="col-12">
+        <div class="col-12">
 
-                                    <label for="message" class="form-label">
-                                        Tell Us About Your Cleaning Needs
-                                    </label>
+            <label for="message" class="form-label">
+                Tell Us About Your Cleaning Needs
+            </label>
 
-                                    <textarea
-                                        class="form-control"
-                                        id="message"
-                                        rows="6"
-                                        placeholder="Tell us about your space, size, cleaning needs, and anything else we should know."
-                                    ></textarea>
+            <textarea
+                class="form-control"
+                id="message"
+                name="Message"
+                rows="6"
+                placeholder="Tell us about your space, size, cleaning needs, and anything else we should know."
+            ></textarea>
 
-                                </div>
+        </div>
 
 
-                                <div class="col-12">
+        <div class="col-12">
 
-                                    <button
-                                        type="submit"
-                                        class="btn primary-btn contact-submit-btn"
-                                    >
-                                        Request My Free Quote
-                                    </button>
+            <button
+                type="submit"
+                class="btn primary-btn contact-submit-btn"
+            >
+                Request My Free Quote
+            </button>
 
-                                </div>
+            <p id="form-status"></p>
 
-                            </div>
+        </div>
 
-                        </form>
+    </div>
+
+</form>
 
                     </div>
 
